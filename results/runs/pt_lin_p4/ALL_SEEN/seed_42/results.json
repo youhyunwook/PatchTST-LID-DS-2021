@@ -1,0 +1,44 @@
+{
+  "source": "pt_lin_p4",
+  "fold": "ALL_SEEN",
+  "seed": 42,
+  "channels": [
+    "syscall"
+  ],
+  "parameters": 495893,
+  "train_recordings": 4087,
+  "val_recordings": 1109,
+  "train_slots": 180812,
+  "val_slots": 49125,
+  "removed_train_attacks": 0,
+  "removed_val_attacks": 0,
+  "heldout_auroc": {
+    "top3": 0.9414029356343915,
+    "mil_valcv_nolen": 0.9917389916162567
+  },
+  "mil_folds": [
+    {
+      "best_select_auprc": 0.993168004967574,
+      "epochs": 21
+    },
+    {
+      "best_select_auprc": 0.9911170509215439,
+      "epochs": 31
+    },
+    {
+      "best_select_auprc": 0.9863393076920717,
+      "epochs": 27
+    },
+    {
+      "best_select_auprc": 0.9894416416458407,
+      "epochs": 23
+    },
+    {
+      "best_select_auprc": 0.9925179814187313,
+      "epochs": 19
+    }
+  ],
+  "runtime_train_s": 2505.759203542955,
+  "runtime_total_s": 2886.8598327548243,
+  "peak_gpu_memory_gb": 0.5163640975952148
+}

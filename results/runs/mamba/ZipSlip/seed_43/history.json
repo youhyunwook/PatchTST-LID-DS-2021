@@ -1,0 +1,200 @@
+[
+  {
+    "phase": "ssl",
+    "epoch": 1,
+    "train": {
+      "loss": 1.427251772819701,
+      "seconds": 244.4800157691352,
+      "windows_per_second": 725.6380422010618,
+      "optimizer_updates": 693
+    },
+    "select": -0.9949984875448207
+  },
+  {
+    "phase": "ssl",
+    "epoch": 2,
+    "train": {
+      "loss": 0.9672233589079728,
+      "seconds": 167.0243899761699,
+      "windows_per_second": 1062.1442774035038,
+      "optimizer_updates": 693
+    },
+    "select": -0.9036705508986687
+  },
+  {
+    "phase": "ssl",
+    "epoch": 3,
+    "train": {
+      "loss": 0.9034640384764363,
+      "seconds": 167.8854171410203,
+      "windows_per_second": 1056.6969009046468,
+      "optimizer_updates": 693
+    },
+    "select": -0.8628486719259874
+  },
+  {
+    "phase": "ssl",
+    "epoch": 4,
+    "train": {
+      "loss": 0.8706658533741873,
+      "seconds": 185.93716361233965,
+      "windows_per_second": 954.107272335667,
+      "optimizer_updates": 693
+    },
+    "select": -0.8385465369817424
+  },
+  {
+    "phase": "ssl",
+    "epoch": 5,
+    "train": {
+      "loss": 0.8497013004653303,
+      "seconds": 201.8937381678261,
+      "windows_per_second": 878.6998626600853,
+      "optimizer_updates": 693
+    },
+    "select": -0.8246128517698418
+  },
+  {
+    "phase": "ssl",
+    "epoch": 6,
+    "train": {
+      "loss": 0.8330616884168563,
+      "seconds": 198.472493161913,
+      "windows_per_second": 893.8467853843836,
+      "optimizer_updates": 693
+    },
+    "select": -0.8102732195538727
+  },
+  {
+    "phase": "ssl",
+    "epoch": 7,
+    "train": {
+      "loss": 0.8238957276008532,
+      "seconds": 163.8119591041468,
+      "windows_per_second": 1082.9734347247002,
+      "optimizer_updates": 693
+    },
+    "select": -0.8001469936855929
+  },
+  {
+    "phase": "ssl",
+    "epoch": 8,
+    "train": {
+      "loss": 0.8112537310047162,
+      "seconds": 169.71163579681888,
+      "windows_per_second": 1045.326086022708,
+      "optimizer_updates": 693
+    },
+    "select": -0.7917638416302964
+  },
+  {
+    "phase": "ssl",
+    "epoch": 9,
+    "train": {
+      "loss": 0.806848450410283,
+      "seconds": 162.18239576090127,
+      "windows_per_second": 1093.8548488427764,
+      "optimizer_updates": 693
+    },
+    "select": -0.7850187114499351
+  },
+  {
+    "phase": "ssl",
+    "epoch": 10,
+    "train": {
+      "loss": 0.7987621590649325,
+      "seconds": 163.32508035516366,
+      "windows_per_second": 1086.2018228567258,
+      "optimizer_updates": 693
+    },
+    "select": -0.7773229340685809
+  },
+  {
+    "phase": "ssl",
+    "epoch": 11,
+    "train": {
+      "loss": 0.7913916229258282,
+      "seconds": 192.19439004501328,
+      "windows_per_second": 923.0446318357717,
+      "optimizer_updates": 693
+    },
+    "select": -0.7737712239093603
+  },
+  {
+    "phase": "ssl",
+    "epoch": 12,
+    "train": {
+      "loss": 0.7877745074052955,
+      "seconds": 174.6350597520359,
+      "windows_per_second": 1015.8555804996759,
+      "optimizer_updates": 693
+    },
+    "select": -0.7699567597121635
+  },
+  {
+    "phase": "finetune",
+    "epoch": 1,
+    "train": {
+      "loss": 0.7601474274729089,
+      "seconds": 78.54480642126873,
+      "windows_per_second": 2258.634378045417,
+      "optimizer_updates": 693
+    },
+    "select": 0.8729051140351739
+  },
+  {
+    "phase": "finetune",
+    "epoch": 2,
+    "train": {
+      "loss": 0.7046275108616553,
+      "seconds": 78.17422441672534,
+      "windows_per_second": 2269.341350344686,
+      "optimizer_updates": 693
+    },
+    "select": 0.844086340454892
+  },
+  {
+    "phase": "finetune",
+    "epoch": 3,
+    "train": {
+      "loss": 0.6929822487655437,
+      "seconds": 75.72775030368939,
+      "windows_per_second": 2342.655093919475,
+      "optimizer_updates": 693
+    },
+    "select": 0.8558541953576994
+  },
+  {
+    "phase": "finetune",
+    "epoch": 4,
+    "train": {
+      "loss": 0.6862470575355843,
+      "seconds": 73.7996941418387,
+      "windows_per_second": 2403.85820107926,
+      "optimizer_updates": 693
+    },
+    "select": 0.8672805784716104
+  },
+  {
+    "phase": "finetune",
+    "epoch": 5,
+    "train": {
+      "loss": 0.6810392098826934,
+      "seconds": 74.10082332603633,
+      "windows_per_second": 2394.0894586209906,
+      "optimizer_updates": 693
+    },
+    "select": 0.8676719921856939
+  },
+  {
+    "phase": "finetune",
+    "epoch": 6,
+    "train": {
+      "loss": 0.678147566570902,
+      "seconds": 75.05524216778576,
+      "windows_per_second": 2363.645694506107,
+      "optimizer_updates": 693
+    },
+    "select": 0.8706410182829409
+  }
+]

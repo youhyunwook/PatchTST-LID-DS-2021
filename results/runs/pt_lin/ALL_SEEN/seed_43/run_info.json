@@ -1,0 +1,15 @@
+{
+  "source": "pt_lin",
+  "fold": "ALL_SEEN",
+  "seed": 43,
+  "channels": [
+    "syscall"
+  ],
+  "parameters": 568469,
+  "train_recordings": 4087,
+  "val_recordings": 1109,
+  "train_slots": 180812,
+  "val_slots": 49125,
+  "removed_train_attacks": 0,
+  "removed_val_attacks": 0
+}

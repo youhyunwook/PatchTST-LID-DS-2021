@@ -1,0 +1,31 @@
+0 done, 20 to run, 1 in parallel
+[2026-11-23 14:30:38] [START] pt_mean__ALL_SEEN__seed43
+[2026-11-23 15:14:58] [OK] pt_mean__ALL_SEEN__seed43 (44.3 min)
+[2026-11-23 15:14:58] [START] pt_mean__CVE-2014-0160__seed43
+[2026-11-23 15:56:08] [OK] pt_mean__CVE-2014-0160__seed43 (41.2 min)
+[2026-11-23 15:56:08] [START] pt_mean__CVE-2017-7529__seed43
+[2026-11-23 16:33:28] [OK] pt_mean__CVE-2017-7529__seed43 (37.3 min)
+[2026-11-23 16:33:28] [START] pt_mean__CVE-2019-5418__seed43
+[2026-11-23 17:04:08] [OK] pt_mean__CVE-2019-5418__seed43 (30.7 min)
+[2026-11-23 17:04:08] [START] pt_mean__ZipSlip__seed43
+[2026-11-23 17:37:18] [OK] pt_mean__ZipSlip__seed43 (33.2 min)
+[SKIP] pt_lin__ALL_SEEN__seed43 claimed by another runner
+[SKIP] pt_lin__CVE-2014-0160__seed43 claimed by another runner
+[SKIP] pt_lin__CVE-2017-7529__seed43 claimed by another runner
+[2026-11-23 17:37:18] [START] pt_lin__CVE-2019-5418__seed43
+[2026-11-23 18:13:38] [OK] pt_lin__CVE-2019-5418__seed43 (36.3 min)
+[SKIP] pt_lin__ZipSlip__seed43 claimed by another runner
+[2026-11-23 18:13:38] [START] pt_mean__ALL_SEEN__seed44
+[2026-11-23 18:45:48] [OK] pt_mean__ALL_SEEN__seed44 (32.2 min)
+[2026-11-23 18:45:48] [START] pt_mean__CVE-2014-0160__seed44
+[2026-11-23 19:26:08] [OK] pt_mean__CVE-2014-0160__seed44 (40.3 min)
+[2026-11-23 19:26:08] [START] pt_mean__CVE-2017-7529__seed44
+[2026-11-23 20:02:58] [OK] pt_mean__CVE-2017-7529__seed44 (36.8 min)
+[SKIP] pt_mean__CVE-2019-5418__seed44 claimed by another runner
+[2026-11-23 20:02:58] [START] pt_mean__ZipSlip__seed44
+[2026-11-23 20:35:58] [OK] pt_mean__ZipSlip__seed44 (33.0 min)
+[SKIP] pt_lin__ALL_SEEN__seed44 claimed by another runner
+[SKIP] pt_lin__CVE-2014-0160__seed44 claimed by another runner
+[SKIP] pt_lin__CVE-2017-7529__seed44 claimed by another runner
+[SKIP] pt_lin__CVE-2019-5418__seed44 claimed by another runner
+[SKIP] pt_lin__ZipSlip__seed44 claimed by another runner

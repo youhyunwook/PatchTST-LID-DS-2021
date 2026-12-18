@@ -1,0 +1,15 @@
+{
+  "source": "pt_lin_p4",
+  "fold": "ZipSlip",
+  "seed": 42,
+  "channels": [
+    "syscall"
+  ],
+  "parameters": 495893,
+  "train_recordings": 4016,
+  "val_recordings": 1086,
+  "train_slots": 177404,
+  "val_slots": 48021,
+  "removed_train_attacks": 71,
+  "removed_val_attacks": 23
+}
